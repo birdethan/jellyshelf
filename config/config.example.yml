@@ -1,0 +1,27 @@
+jellyfin:
+  url: http://192.168.1.32:8096
+  api_key: replace-with-your-api-key
+  timeout_seconds: 20
+  verify_ssl: true
+
+sync:
+  interval_minutes: 60
+
+libraries:
+  movies: true
+  shows: true
+
+genres:
+  - Action
+  - Adventure
+  - Comedy
+  - Crime
+  - Documentary
+  - Drama
+  - Family
+  - Fantasy
+  - Horror
+  - Mystery
+  - Romance
+  - Science Fiction
+  - Thriller
